@@ -1,5 +1,7 @@
 {
+  "name": "deno-pigg",
   "tasks": {
-    "dev": "deno run --watch main.ts"
+    "dev": "deno run --watch main.ts",
+    "deploy": "denoflare push main.ts --name deno-pigg"
   }
 }
